@@ -170,7 +170,7 @@ img { max-width: 100%; }
 /* Guide */
 .page-hero { padding: 100px 48px 80px; border-bottom: 1px solid var(--line); background: radial-gradient(circle at 80% 20%, rgba(55,119,255,.12), transparent 35%), linear-gradient(180deg,#090d15,#07090f); }
 .page-hero > div { padding: 0; }
-.page-hero h1 { max-width: 1000px; margin-top: 24px; font-size: clamp(3.2rem, 6vw, 6.5rem); font-weight: 950; line-height: .93; letter-spacing: -.065em; }
+.page-hero h1 { overflow-wrap: anywhere; max-width: min(100%, 1000px); margin-top: 24px; font-size: clamp(3.2rem, 6vw, 6.5rem); font-weight: 950; line-height: .93; letter-spacing: -.065em; }
 .page-hero > div > p:last-child { max-width: 700px; margin-top: 26px; color: var(--muted); font-size: 15px; line-height: 1.8; }
 .guide-progress { position: fixed; z-index: 60; top: 75px; left: 0; height: 2px; width: 100%; background: var(--lime); transform-origin: left; animation: guide-progress linear; animation-timeline: scroll(); }
 .guide-sidebar { position: sticky; top: 105px; align-self: start; }
@@ -304,7 +304,7 @@ img { max-width: 100%; }
 @media (max-width: 767px) {
   .section-shell, .offline-section, .display-section { padding: 76px 20px; }
   .page-hero { padding: 75px 20px 60px; }
-  .page-hero h1 { font-size: clamp(3rem,14vw,5rem); }
+  .page-hero h1 { font-size: clamp(2.25rem, 10vw, 4.5rem); }
   .section-heading { margin-bottom: 35px; }
   .section-heading h2, .section-title { font-size: clamp(2.5rem,11vw,4rem); }
   .hero-title { font-size: clamp(3.4rem,14vw,5.4rem); }
