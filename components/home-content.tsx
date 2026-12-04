@@ -146,6 +146,13 @@ export function HomeContent() {
   const { lang } = useLanguage();
   const c = copy[lang];
   return <main>
+    <section className="mx-auto max-w-[1440px] px-5 pt-6 sm:px-8" aria-label="Desktop preview">
+      <div className="rounded-2xl border border-amber-300/30 bg-amber-400/[.07] p-5 text-sm leading-6 text-white/80">
+        <p className="font-bold text-amber-200">{lang === 'fr' ? 'Desktop 1.2.28 — version de test' : 'Desktop 1.2.28 — test preview'}</p>
+        <p className="mt-1">{lang === 'fr' ? 'Non validée sur Windows. Sauvegardez vos données avant utilisation. Les paiements, achats de matchs et offres événement ne sont pas encore opérationnels. La version stable 1.2.27 reste disponible ci-dessous.' : 'Not yet validated on Windows. Back up your data before use. Payments, extra-match purchases and event plans are not operational yet. The stable 1.2.27 release remains available below.'}</p>
+        <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2"><a className="font-semibold text-amber-200 underline" href="https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.28-preview/TKD-Scoring-Windows-x64.zip">{lang === 'fr' ? 'Télécharger la version de test Windows' : 'Download the Windows test preview'}</a><a className="text-white/70 underline" href="https://github.com/adamaghzad/TKDtech/releases/tag/desktop-v1.2.28-preview">{lang === 'fr' ? 'Détails et SHA-256' : 'Release details and SHA-256'}</a></div>
+      </div>
+    </section>
     <section id="system" className="section-shell scroll-mt-24">
       <div className="section-heading split-heading"><div><p className="eyebrow"><span />{c.productTag}</p><h2>{c.productTitle}</h2></div><div><p>{c.productText}</p><ul className="check-list">{c.productPoints.map((item) => <li key={item}><Check />{item}</li>)}</ul></div></div>
       <div className="browser-frame product-shot reveal-view">
