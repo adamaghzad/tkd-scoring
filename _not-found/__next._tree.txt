@@ -1,4 +1,4 @@
-:HL["/tkd-scoring/_next/static/chunks/3f4u7vtckjhmn.css","style"]
+:HL["/tkd-scoring/_next/static/chunks/3z-4nz6sez3ez.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"Eayao2c-HbCZfD8nmH2bp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"zo9uhp-WWAHg8uurLxe0K","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
