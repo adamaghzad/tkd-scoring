@@ -3,7 +3,8 @@
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Check, ChevronRight, Download, FileChartColumn, History, Monitor, Network, ShieldCheck, Smartphone, Trophy, WifiOff, Zap } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
-import { asset, desktopVersion, downloadUrl } from '@/lib/site';
+import { asset } from '@/lib/site';
+const previewDownloadUrl = 'https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.31-preview/TKD-Scoring-Windows-x64.zip';
 import { plans } from '@/lib/plans';
 
 const copy = {
@@ -12,10 +13,10 @@ const copy = {
     heroA: 'Every point.',
     heroB: 'One source of truth.',
     intro: 'The complete taekwondo tournament workspace—registration, brackets, live judging, scoreboards and results—running from one Windows laptop, with or without Internet.',
-    download: 'Download for Windows',
+    download: 'Download 1.2.31 preview',
     android: 'Install Android (validation)',
     explore: 'Explore the system',
-    v: `Desktop v${desktopVersion} · Windows 10/11 x64`,
+    v: 'Desktop v1.2.31 preview · Windows 10/11 x64',
     proof: ['No Node installation', 'Offline LAN ready', 'Persistent SQLite data'],
     scroll: 'Scroll to discover',
     productTag: 'THE CONTROL DESK',
@@ -77,10 +78,10 @@ const copy = {
     heroA: 'Chaque point.',
     heroB: 'Une seule source de vérité.',
     intro: 'L’espace complet pour vos tournois de taekwondo—inscriptions, tableaux, juges, scores et résultats—depuis un ordinateur Windows, avec ou sans Internet.',
-    download: 'Télécharger pour Windows',
+    download: 'Télécharger 1.2.31 test',
     android: 'Installer Android (validation)',
     explore: 'Découvrir le système',
-    v: `Desktop v${desktopVersion} · Windows 10/11 x64`,
+    v: 'Desktop v1.2.31 test · Windows 10/11 x64',
     proof: ['Aucune installation Node', 'Réseau local hors ligne', 'Données SQLite persistantes'],
     scroll: 'Faites défiler pour découvrir',
     productTag: 'LE POSTE DE CONTRÔLE',
@@ -210,6 +211,6 @@ export function HomeContent() {
       <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[.65fr_1.35fr]"><div><p className="eyebrow"><span />{c.faqTag}</p><h2 className="section-title !text-4xl sm:!text-5xl">{c.faqTitle}</h2></div><div className="faq-list">{c.faqs.map(([question, answer], index) => <details key={question} open={index === 0}><summary>{question}<span>+</span></summary><p>{answer}</p></details>)}</div></div>
     </section>
 
-    <section className="final-cta"><div className="final-cta-grid" /><div className="relative z-10 mx-auto max-w-4xl"><p className="eyebrow justify-center"><span />{c.finalTag}</p><h2>{c.finalTitle}</h2><p>{c.finalText}</p><div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row"><a className="button-primary" href={downloadUrl}>{c.download}<Download className="size-4" /></a><Link className="button-secondary" href="/guide/">{c.guide}<ArrowUpRight className="size-4" /></Link></div></div><ShieldCheck className="final-watermark" /></section>
+    <section className="final-cta"><div className="final-cta-grid" /><div className="relative z-10 mx-auto max-w-4xl"><p className="eyebrow justify-center"><span />{c.finalTag}</p><h2>{c.finalTitle}</h2><p>{c.finalText}</p><div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row"><a className="button-primary" href={previewDownloadUrl}>{c.download}<Download className="size-4" /></a><Link className="button-secondary" href="/guide/">{c.guide}<ArrowUpRight className="size-4" /></Link></div></div><ShieldCheck className="final-watermark" /></section>
   </main>;
 }

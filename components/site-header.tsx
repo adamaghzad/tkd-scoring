@@ -6,11 +6,11 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { Brand } from './brand';
 import { useLanguage } from '@/lib/i18n';
-import { downloadUrl } from '@/lib/site';
+const previewDownloadUrl = 'https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.31-preview/TKD-Scoring-Windows-x64.zip';
 
 const copy = {
-  en: { product: 'Product', android: 'Android', guide: 'Guide', pricing: 'Subscription', download: 'Download', open: 'Open navigation', close: 'Close navigation' },
-  fr: { product: 'Produit', android: 'Android', guide: 'Guide', pricing: 'Abonnement', download: 'Télécharger', open: 'Ouvrir la navigation', close: 'Fermer la navigation' },
+  en: { product: 'Product', android: 'Android', guide: 'Guide', pricing: 'Subscription', download: 'Download 1.2.31 preview', open: 'Open navigation', close: 'Close navigation' },
+  fr: { product: 'Produit', android: 'Android', guide: 'Guide', pricing: 'Abonnement', download: 'Télécharger 1.2.31 test', open: 'Ouvrir la navigation', close: 'Fermer la navigation' },
 };
 
 export function SiteHeader() {
@@ -35,13 +35,13 @@ export function SiteHeader() {
           <button type="button" onClick={() => setLang('en')} className={lang === 'en' ? 'active' : ''} aria-pressed={lang === 'en'}>EN</button>
           <button type="button" onClick={() => setLang('fr')} className={lang === 'fr' ? 'active' : ''} aria-pressed={lang === 'fr'}>FR</button>
         </div>
-        <a href={downloadUrl} className="button-primary hidden !min-h-10 !px-4 !text-[11px] sm:inline-flex">{c.download}<ArrowUpRight className="size-3.5" /></a>
+        <a href={previewDownloadUrl} className="button-primary hidden !min-h-10 !px-4 !text-[11px] sm:inline-flex">{c.download}<ArrowUpRight className="size-3.5" /></a>
         <button type="button" className="icon-button lg:hidden" aria-label={open ? c.close : c.open} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
       </div>
     </div>
     {open && <nav className="mobile-nav lg:hidden" aria-label="Mobile navigation">
       {links.map((link) => <Link key={link.href} href={link.href} onClick={() => setOpen(false)} className={pathname === link.href ? 'active' : ''}>{link.label}<ArrowUpRight className="size-4" /></Link>)}
-      <a href={downloadUrl} className="button-primary mt-3">{c.download}<ArrowUpRight className="size-4" /></a>
+      <a href={previewDownloadUrl} className="button-primary mt-3">{c.download}<ArrowUpRight className="size-4" /></a>
     </nav>}
   </header>;
 }
