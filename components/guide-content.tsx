@@ -18,7 +18,7 @@ interface Section {
   note?: string;
 }
 
-const icons = [MonitorDown, Download, Play, Trophy, Smartphone, Settings2, HardDrive, Wrench, ClipboardCheck];
+const icons = [MonitorDown, Download, Play, Trophy, Smartphone, Settings2, HardDrive, Wrench, ClipboardCheck, ShieldCheck];
 
 function sections(lang: 'en' | 'fr'): Section[] {
   const fr = lang === 'fr';
@@ -214,6 +214,25 @@ function sections(lang: 'en' | 'fr'): Section[] {
         'Fallback procedure understood by the operator and referee.',
         'Physical Windows and venue validation completed before official use.',
       ],
+    },
+    {
+      id: 'match-credits',
+      title: fr ? '10. Matchs supplémentaires — en préparation' : '10. Extra matches — in preparation',
+      intro: fr ? 'Les crédits de matchs supplémentaires sont en cours de développement pour les formules mensuelles SALLE, SALLE+ et PRO. Ils ne sont pas encore disponibles à l’achat ou à l’activation sur ce site.' : 'Extra match credits are being developed for the SALLE, SALLE+ and PRO monthly plans. They are not yet available for purchase or activation on this site.',
+      bullets: fr ? [
+        'Packs envisagés, tarifs indicatifs : +100 matchs pour 39 MAD, +250 pour 79 MAD ou +500 pour 129 MAD.',
+        'Les nouveaux crédits sont prévus sans expiration et liés au code d’installation d’un seul PC.',
+        'Une licence active restera nécessaire. Le quota mensuel inclus sera utilisé avant les crédits ; seul le premier démarrage d’un match sera décompté.',
+        'Le paiement sera vérifié manuellement avant l’émission d’un crédit signé. Ne transmettez jamais votre licence ou votre crédit dans un espace public.',
+        'La restauration d’une ancienne sauvegarde hors ligne peut ramener un ancien solde : contactez l’assistance en cas de changement de PC ou de restauration.',
+      ] : [
+        'Planned packs and indicative prices: +100 matches for 39 MAD, +250 for 79 MAD, or +500 for 129 MAD.',
+        'New credits are planned without expiry and are bound to one PC installation code.',
+        'An active license will still be required. The included monthly allowance is used first; only a match’s first start is counted.',
+        'Payment will be verified manually before a signed credit is issued. Never post your license or credit publicly.',
+        'Restoring an older offline backup may restore an earlier balance: contact support when changing computers or restoring data.',
+      ],
+      note: fr ? 'La version 1.2.31 actuellement proposée ne permet pas d’acheter ou d’importer ces crédits. Une version compatible et son service d’émission restent à valider et à publier.' : 'The currently offered version 1.2.31 does not support purchasing or importing these credits. A compatible release and its issuance service still need validation and publication.',
     },
   ];
 }
