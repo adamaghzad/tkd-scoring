@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Check, ChevronRight, Download, FileChartColumn, History, Monitor, Network, ShieldCheck, Smartphone, Trophy, WifiOff, Zap } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 import { asset } from '@/lib/site';
-const previewDownloadUrl = 'https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.31-preview/TKD-Scoring-Windows-x64.zip';
+const previewDownloadUrl = 'https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.32-preview/TKD-Scoring-Windows-x64.zip';
 import { plans } from '@/lib/plans';
 
 const copy = {
@@ -13,10 +13,10 @@ const copy = {
     heroA: 'Every point.',
     heroB: 'One source of truth.',
     intro: 'The complete taekwondo tournament workspace—registration, brackets, live judging, scoreboards and results—running from one Windows laptop, with or without Internet.',
-    download: 'Download 1.2.31 preview',
+    download: 'Download 1.2.32 preview',
     android: 'Install Android (validation)',
     explore: 'Explore the system',
-    v: 'Desktop v1.2.31 preview · Windows 10/11 x64',
+    v: 'Desktop v1.2.32 preview · Windows 10/11 x64',
     proof: ['No Node installation', 'Offline LAN ready', 'Persistent SQLite data'],
     scroll: 'Scroll to discover',
     productTag: 'THE CONTROL DESK',
@@ -78,10 +78,10 @@ const copy = {
     heroA: 'Chaque point.',
     heroB: 'Une seule source de vérité.',
     intro: 'L’espace complet pour vos tournois de taekwondo—inscriptions, tableaux, juges, scores et résultats—depuis un ordinateur Windows, avec ou sans Internet.',
-    download: 'Télécharger 1.2.31 test',
+    download: 'Télécharger 1.2.32 test',
     android: 'Installer Android (validation)',
     explore: 'Découvrir le système',
-    v: 'Desktop v1.2.31 test · Windows 10/11 x64',
+    v: 'Desktop v1.2.32 test · Windows 10/11 x64',
     proof: ['Aucune installation Node', 'Réseau local hors ligne', 'Données SQLite persistantes'],
     scroll: 'Faites défiler pour découvrir',
     productTag: 'LE POSTE DE CONTRÔLE',
@@ -149,9 +149,9 @@ export function HomeContent() {
   return <main>
     <section className="mx-auto max-w-[1440px] px-5 pt-6 sm:px-8" aria-label="Desktop preview">
       <div className="rounded-2xl border border-amber-300/30 bg-amber-400/[.07] p-5 text-sm leading-6 text-white/80">
-        <p className="font-bold text-amber-200">{lang === 'fr' ? 'Desktop 1.2.31 — version de test' : 'Desktop 1.2.31 — test preview'}</p>
+        <p className="font-bold text-amber-200">{lang === 'fr' ? 'Desktop 1.2.32 — version de test' : 'Desktop 1.2.32 — test preview'}</p>
         <p className="mt-1">{lang === 'fr' ? 'Non validée sur Windows. Sauvegardez vos données avant utilisation. Les paiements, achats de matchs et offres événement ne sont pas encore opérationnels. La version stable 1.2.27 reste disponible ci-dessous.' : 'Not yet validated on Windows. Back up your data before use. Payments, extra-match purchases and event plans are not operational yet. The stable 1.2.27 release remains available below.'}</p>
-        <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2"><a className="font-semibold text-amber-200 underline" href="https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.31-preview/TKD-Scoring-Windows-x64.zip">{lang === 'fr' ? 'Télécharger la version de test Windows' : 'Download the Windows test preview'}</a><a className="text-white/70 underline" href="https://github.com/adamaghzad/TKDtech/releases/tag/desktop-v1.2.31-preview">{lang === 'fr' ? 'Détails et SHA-256' : 'Release details and SHA-256'}</a></div>
+        <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2"><a className="font-semibold text-amber-200 underline" href="https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.32-preview/TKD-Scoring-Windows-x64.zip">{lang === 'fr' ? 'Télécharger la version de test Windows' : 'Download the Windows test preview'}</a><a className="text-white/70 underline" href="https://github.com/adamaghzad/TKDtech/releases/tag/desktop-v1.2.32-preview">{lang === 'fr' ? 'Détails et SHA-256' : 'Release details and SHA-256'}</a></div>
       </div>
     </section>
     <section id="system" className="section-shell scroll-mt-24">

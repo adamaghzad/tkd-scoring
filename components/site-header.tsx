@@ -6,11 +6,11 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { Brand } from './brand';
 import { useLanguage } from '@/lib/i18n';
-const previewDownloadUrl = 'https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.31-preview/TKD-Scoring-Windows-x64.zip';
+const previewDownloadUrl = 'https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.32-preview/TKD-Scoring-Windows-x64.zip';
 
 const copy = {
-  en: { product: 'Product', android: 'Android', guide: 'Guide', pricing: 'Subscription', download: 'Download 1.2.31 preview', open: 'Open navigation', close: 'Close navigation' },
-  fr: { product: 'Produit', android: 'Android', guide: 'Guide', pricing: 'Abonnement', download: 'Télécharger 1.2.31 test', open: 'Ouvrir la navigation', close: 'Fermer la navigation' },
+  en: { product: 'Product', android: 'Android', guide: 'Guide', pricing: 'Subscription', download: 'Download 1.2.32 preview', open: 'Open navigation', close: 'Close navigation' },
+  fr: { product: 'Produit', android: 'Android', guide: 'Guide', pricing: 'Abonnement', download: 'Télécharger 1.2.32 test', open: 'Ouvrir la navigation', close: 'Fermer la navigation' },
 };
 
 export function SiteHeader() {

@@ -57,7 +57,7 @@ function sections(lang: 'en' | 'fr'): Section[] {
       ],
       code: 'certutil -hashfile TKD-Scoring-Windows-x64.zip SHA256',
       codeLabel: `SHA-256 · v${desktopVersion}`,
-      note: `${fr ? 'Hash attendu' : 'Expected hash'}: ${checksum}`,
+      note: `${fr ? 'SHA-256 stable' : 'Stable SHA-256'} v${desktopVersion}: ${checksum} · ${fr ? 'SHA-256 version de test' : 'Preview SHA-256'} v1.2.32: ba01468eece8deadc64741b26b22c6bfda7259007561d51bb2a6e495b5889889`,
     },
     {
       id: 'first-run',
@@ -232,7 +232,7 @@ function sections(lang: 'en' | 'fr'): Section[] {
         'Payment will be verified manually before a signed credit is issued. Never post your license or credit publicly.',
         'Restoring an older offline backup may restore an earlier balance: contact support when changing computers or restoring data.',
       ],
-      note: fr ? 'La version 1.2.31 actuellement proposée ne permet pas d’acheter ou d’importer ces crédits. Une version compatible et son service d’émission restent à valider et à publier.' : 'The currently offered version 1.2.31 does not support purchasing or importing these credits. A compatible release and its issuance service still need validation and publication.',
+      note: fr ? 'La 1.2.32 de test contient l’écran d’import, mais le service d’émission n’est pas déployé et le parcours complet reste à valider sur Windows. Aucun achat n’est encore disponible.' : 'The 1.2.32 test preview includes an import screen, but the issuance service is not deployed and the complete flow still requires Windows validation. Purchases are not yet available.',
     },
   ];
 }
@@ -247,8 +247,8 @@ export function GuideContent() {
     <div className="guide-progress" />
     <section className="page-hero">
       <div className="mx-auto max-w-[1440px]"><p className="eyebrow"><span />{fr ? 'DOCUMENTATION PRATIQUE' : 'PRACTICAL DOCUMENTATION'}</p><h1>{fr ? 'Du téléchargement au premier match.' : 'From download to first match.'}</h1><p>{fr ? 'Un guide complet pour installer, préparer, connecter et exploiter TKD Scoring sur votre propre réseau local.' : 'A complete guide to installing, preparing, connecting and operating TKD Scoring on your own local network.'}</p>
-        <div className="mt-7 flex flex-wrap gap-3"><a className="button-primary" href="https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.31-preview/TKD-Scoring-Windows-x64.zip">{fr ? 'Télécharger v1.2.31 — test' : 'Download v1.2.31 — preview'}<Download className="size-4" /></a><a className="button-secondary" href={downloadUrl}>{fr ? `Télécharger v${desktopVersion} stable` : `Download v${desktopVersion} stable`}<Download className="size-4" /></a><button className="button-secondary" type="button" onClick={() => window.print()}>{fr ? 'Imprimer le guide' : 'Print guide'}<Printer className="size-4" /></button></div>
-        <p className="mt-4 max-w-2xl text-sm leading-6 text-amber-200">{fr ? 'La 1.2.31 est une version de test non validée sur Windows. Sauvegardez vos données avant utilisation ; les paiements, achats de matchs et offres événement ne sont pas encore opérationnels.' : 'Version 1.2.31 is a test preview not yet validated on Windows. Back up your data before use; payments, extra-match purchases and event plans are not yet operational.'}</p>
+        <div className="mt-7 flex flex-wrap gap-3"><a className="button-primary" href="https://github.com/adamaghzad/TKDtech/releases/download/desktop-v1.2.32-preview/TKD-Scoring-Windows-x64.zip">{fr ? 'Télécharger v1.2.32 — test' : 'Download v1.2.32 — preview'}<Download className="size-4" /></a><a className="button-secondary" href={downloadUrl}>{fr ? `Télécharger v${desktopVersion} stable` : `Download v${desktopVersion} stable`}<Download className="size-4" /></a><button className="button-secondary" type="button" onClick={() => window.print()}>{fr ? 'Imprimer le guide' : 'Print guide'}<Printer className="size-4" /></button></div>
+        <p className="mt-4 max-w-2xl text-sm leading-6 text-amber-200">{fr ? 'La 1.2.32 est une version de test non validée sur Windows. Sauvegardez vos données avant utilisation ; les paiements, achats de matchs et offres événement ne sont pas encore opérationnels.' : 'Version 1.2.32 is a test preview not yet validated on Windows. Back up your data before use; payments, extra-match purchases and event plans are not yet operational.'}</p>
       </div>
     </section>
     <div className="mx-auto grid max-w-[1440px] gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[270px_1fr] lg:px-12 lg:py-20">
